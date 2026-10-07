@@ -4,9 +4,21 @@ import { Navbar } from '@/components/Navbar';
 import { FinalScreen } from '@/components/FinalScreen';
 import { ArrowLeft, ShieldCheck } from 'lucide-react';
 
-export const metadata = {
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
   title: 'Privacy Policy — Mikana',
-  description: 'Mikana Commercial Privacy Policy and Data Protection Disclosures.',
+  description:
+    'Mikana Commercial Privacy Policy and Data Protection Disclosures. Learn how Mikana protects your trade group privacy with zero access to personal chats.',
+  alternates: {
+    canonical: '/privacy',
+  },
+  openGraph: {
+    title: 'Privacy Policy — Mikana',
+    description:
+      'Mikana Commercial Privacy Policy and Data Protection Disclosures.',
+    url: '/privacy',
+  },
 };
 
 export default function PrivacyPage() {

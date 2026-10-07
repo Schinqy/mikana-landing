@@ -1,0 +1,37 @@
+# Mikana — AI Sales Assistant for WhatsApp
+
+> Mikana is an AI sales assistant that monitors WhatsApp business and trade groups 24/7, identifies customer inquiries matching what you sell, and sends instant push notifications to your phone so you can quote and close deals first.
+
+## Core Capabilities
+- **24/7 Group Monitoring**: Continually scans designated WhatsApp trade groups for buyer inquiries (e.g. requests for automotive spare parts, building materials, agricultural produce, hardware, electrical items, freight, or specialized trade services).
+- **Sub-30s Lead Alerts**: Detects buyer intent and delivers immediate push notifications containing the exact customer request, group context, and direct reply link.
+- **AutoPilot Automated Quoting**: Optional automated responder that sends accurate, pre-configured product quotes and availability details to customers even when the business owner is busy or away.
+- **Zero Spam & High Precision**: Only alerts the seller when an inquiry matches their declared inventory, catalog, or services.
+
+## Privacy & Security
+- **Strict Privacy Guarantee**: Mikana only monitors trade groups explicitly designated by the user.
+- **No Private Chat Access**: Personal 1-on-1 conversations, family chats, and voice calls are never read, accessed, or stored.
+- **End-to-End Encryption**: WhatsApp connection uses multi-device Signal protocol pairing.
+- **Compliance**: Designed for business communication in accordance with telecommunications regulations (including POTRAZ compliance standards in Zimbabwe).
+
+## Who It Is For
+- Automotive spare parts dealers and mechanics
+- Hardware, plumbing, electrical, and building material suppliers
+- Agricultural commodity and livestock traders
+- Freight, transport, and delivery operators
+- Independent contractors, technicians, and service providers
+- Informal and formal SME merchants doing business over WhatsApp
+
+## Availability & Downloads
+- **Operating System**: Android (Android 8.0 and above).
+- **Google Play Store**: https://play.google.com/store/apps/details?id=com.mikana.mikana
+- **Website**: https://mikana.lui.co.zw
+- **Roadmap**: Web dashboard and iOS versions in active development.
+
+## Developer & Company
+- **Company**: Lui Tech
+- **Support Email**: info@lui.co.zw / luitechzw@gmail.com
+- **Phone / WhatsApp**: +263 776 432 893 / +263 780 331 740
+
+## Extended Documentation
+- [Full LLM Knowledge Base](https://mikana.lui.co.zw/llms-full.txt): Comprehensive product walkthrough, step-by-step guides, complete FAQ, and vertical examples.

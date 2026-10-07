@@ -5,7 +5,7 @@ import { ArrowRight, Bot, Clock, CheckCircle2, ShieldCheck, Zap } from 'lucide-r
 
 export function AutoPilotSection() {
   return (
-    <section className="py-12 sm:py-16 border-t border-[#EBEBE6] bg-[#FAFAF8]">
+    <section id="autopilot" className="py-12 sm:py-16 border-t border-[#EBEBE6] bg-[#FAFAF8]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}

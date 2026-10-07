@@ -14,6 +14,7 @@ interface SamsungPhoneFrameProps {
 export function SamsungPhoneFrame({
   src,
   alt,
+  priority = false,
   className = '',
   caption,
   children,
@@ -37,7 +38,10 @@ export function SamsungPhoneFrame({
                 src={src}
                 alt={alt || ''}
                 className="w-full h-full object-cover object-top select-none"
-                loading="lazy"
+                loading={priority ? 'eager' : 'lazy'}
+                decoding="async"
+                // @ts-expect-error fetchPriority supported in modern browsers
+                fetchpriority={priority ? 'high' : 'auto'}
               />
             </div>
           ) : null}

@@ -6,7 +6,7 @@ import { SamsungPhoneFrame } from './SamsungPhoneFrame';
 
 export function NotificationSection() {
   return (
-    <section className="py-12 sm:py-16 bg-[#FAFAF8] border-t border-[#EBEBE6]">
+    <section id="notifications" className="py-12 sm:py-16 bg-[#FAFAF8] border-t border-[#EBEBE6]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}

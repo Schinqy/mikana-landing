@@ -1,0 +1,117 @@
+# Mikana — Comprehensive Product & Knowledge Documentation
+
+## 1. Product Overview
+Mikana is a dedicated AI sales assistant engineered specifically for commercial trade conducted over WhatsApp. In emerging markets, particularly across Southern Africa (such as Zimbabwe), hundreds of thousands of commercial transactions occur inside large WhatsApp groups where buyers post requests like "Looking for Hilux D4D diesel injector pump", "Who has 50 bags of PPC cement in Msasa?", or "Need 30 tons flatbed truck from Harare to Bulawayo".
+
+Because WhatsApp groups move at high speed, trade opportunities are quickly buried under hundreds of messages. Sellers who manually scroll groups miss leads or respond hours late after competitor merchants have already closed the deal.
+
+Mikana solves this problem:
+1. It continuously monitors selected WhatsApp trade groups 24 hours a day, 7 days a week.
+2. It parses every message in real time, filtering out chatter, noise, jokes, and irrelevant requests.
+3. It cross-references inquiries against the seller's catalog, inventory, and trade profile.
+4. When a matching request is detected, Mikana sends an instant high-priority push notification directly to the seller's Android phone.
+5. If the seller is occupied, an optional AutoPilot engine can craft and dispatch an immediate quote on their behalf.
+
+---
+
+## 2. Product Architecture & 5-Step Flow
+
+### Step 01: Connect WhatsApp
+The user pairs their business WhatsApp account using standard multi-device pairing powered by the end-to-end Signal protocol. The user chooses which public trade or community groups to monitor. Mikana never touches, scans, or reads private 1-on-1 chats.
+
+### Step 02: Define What You Sell
+The merchant inputs their product catalog, brand specializations, services, and inventory capabilities (e.g. "Toyota, Nissan, Isuzu engine spares", "Plumbing fittings & PVC pipes", "Agricultural chemicals and seeds"). Mikana’s semantic engine understands natural language variations, slang, typos, and multilingual requests.
+
+### Step 03: 24/7 Group Monitoring
+Mikana's background service tracks conversation streams across all designated trade groups around the clock, even when the merchant's screen is locked or while they are serving in-store customers.
+
+### Step 04: Instant Opportunity Alerts
+When a prospective buyer asks for an item the merchant provides, Mikana generates an actionable lead card within seconds. The card includes:
+- Exact buyer request
+- The WhatsApp group where it was posted
+- Matched inventory item
+- Direct one-tap button to open the chat and reply
+
+### Step 05: AutoPilot Automated Quoting (Optional)
+When activated, AutoPilot allows the merchant to respond instantly with configured price points, stock availability, and shop collection instructions, guaranteeing the merchant is always first to pitch the prospective buyer.
+
+---
+
+## 3. Real-World Use Cases & Supported Verticals
+
+1. **Automotive Spare Parts & Accessories**:
+   - Inquiries: "Looking for Toyota Hilux injector pump", "Who has Golf 4 steering rack?", "Need brake pads for Honda Fit 2010".
+   - Benefit: Auto parts groups receive thousands of inquiries daily. Mikana captures parts requests within seconds.
+
+2. **Building Materials, Hardware & Plumbing**:
+   - Inquiries: "Need 200 bags PPC 32.5 cement delivered to Norton", "Who has 110mm PVC waste pipe?", "3/4 inch galvanised elbows in stock?".
+   - Benefit: High-ticket construction leads are intercepted before contractors buy elsewhere.
+
+3. **Agriculture, Produce & Commodities**:
+   - Inquiries: "Looking for 10 tonnes sugar beans", "Who has day-old Cobb 500 broiler chicks?", "Need ammonium nitrate fertiliser".
+   - Benefit: Commodity trading requires fast price quoting before spot prices change.
+
+4. **Freight, Haulage & Logistics**:
+   - Inquiries: "30 tonne truck needed Harare to Mutare", "Any 7-tonne truck available in Graniteside for loading today?".
+   - Benefit: Instant load-matching for transport operators without waiting on dispatch boards.
+
+5. **Trade Services & Technicians**:
+   - Inquiries: "Need certified electrician for borehole solar installation", "Aluminium sliding doors installer needed in Borrowdale".
+
+---
+
+## 4. Privacy, Security & Regulatory Compliance
+
+- **No Private Chat Monitoring**: Mikana strictly confines its operations to the specific WhatsApp trade groups designated by the user. Personal messages, family group chats, private 1-on-1 conversations, and phone calls are completely excluded from monitoring.
+- **Signal Protocol Encryption**: Multi-device pairing adheres to end-to-end encryption standards.
+- **Regulatory Framework**: Designed and maintained in compliance with telecommunications standards and regulatory frameworks, including the Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ).
+- **Data Deletion Rights**: Users have the right to revoke group permissions, unlink accounts, and request permanent deletion of all account data via the in-app settings or the web deletion portal at https://mikana.lui.co.zw/delete-account.
+
+---
+
+## 5. Frequently Asked Questions (FAQ)
+
+### What is Mikana?
+Mikana helps businesses find customer requests in WhatsApp groups that match what they sell or the services they provide.
+
+### Does Mikana replace WhatsApp?
+No. Customers continue using WhatsApp. Mikana helps the business find relevant opportunities within the conversations where those customers are already asking.
+
+### Does Mikana monitor every WhatsApp group?
+No. The business chooses the specific groups it wants Mikana to monitor.
+
+### What about privacy? Does Mikana read my private chats?
+No. Mikana only monitors the specific WhatsApp trade groups you explicitly choose to monitor. Your private 1-on-1 chats, calls, and family conversations are never accessed, read, or stored. Multi-device pairing uses end-to-end Signal protocol encryption.
+
+### How does Mikana know what I sell?
+You provide information about your products, services, and capabilities so Mikana knows what kinds of opportunities are relevant to you.
+
+### What happens when Mikana finds an opportunity?
+Mikana identifies the request, provides the relevant opportunity details, and sends an immediate notification so you can act.
+
+### Can Mikana respond for me?
+Yes. AutoPilot can respond when enabled, using the business information and instructions you have provided.
+
+### What if I am offline?
+You can still receive opportunity notifications when connectivity is available, and AutoPilot can continue responding when you have enabled it.
+
+### Is Mikana only for large businesses?
+No. Mikana is designed for merchants, freelancers, contractors, service providers, and small businesses.
+
+### Is Mikana available now?
+Yes! Mikana is officially live and available for download on the Google Play Store for Android. You can install it today and start monitoring your trade groups immediately.
+
+### Is there an iPhone / iOS version?
+Mikana is currently available on Android. Web and iOS versions are currently in development. If your business operates WhatsApp on Android, you can get started right away.
+
+---
+
+## 6. Official Links & Contact Information
+- **Google Play Store**: https://play.google.com/store/apps/details?id=com.mikana.mikana
+- **Web App / Landing**: https://mikana.lui.co.zw
+- **Privacy Policy**: https://mikana.lui.co.zw/privacy
+- **Terms of Service**: https://mikana.lui.co.zw/terms
+- **Account Deletion Portal**: https://mikana.lui.co.zw/delete-account
+- **Developer / Company**: Lui Tech
+- **Customer Support**: info@lui.co.zw
+- **Direct Phone & WhatsApp**: +263 776 432 893 / +263 780 331 740

@@ -4,9 +4,20 @@ import { Navbar } from '@/components/Navbar';
 import { FinalScreen } from '@/components/FinalScreen';
 import { ArrowLeft, FileText, AlertTriangle } from 'lucide-react';
 
-export const metadata = {
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
   title: 'Terms of Service — Mikana',
-  description: 'Mikana Terms of Service and User Agreement.',
+  description:
+    'Mikana Terms of Service and User Agreement. Review our commercial terms, platform guidelines, and trade group monitoring policies.',
+  alternates: {
+    canonical: '/terms',
+  },
+  openGraph: {
+    title: 'Terms of Service — Mikana',
+    description: 'Mikana Terms of Service and User Agreement.',
+    url: '/terms',
+  },
 };
 
 export default function TermsPage() {

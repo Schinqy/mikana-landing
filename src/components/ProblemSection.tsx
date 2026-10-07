@@ -5,7 +5,7 @@ import { XCircle, CheckCircle2, Clock, Zap, ArrowRight } from 'lucide-react';
 
 export function ProblemSection() {
   return (
-    <section className="py-12 sm:py-16 border-y border-[#E5E5E0] bg-white">
+    <section id="problem" className="py-12 sm:py-16 border-y border-[#E5E5E0] bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header Statement */}

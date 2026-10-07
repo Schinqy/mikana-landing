@@ -54,7 +54,10 @@ export function HeroVisual() {
             
 
             {/* Headline with Typewriter */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[44px] xl:text-[50px] font-bold tracking-[-0.035em] text-[#1C1C1E] leading-[1.12]">
+            <h1
+              className="text-3xl sm:text-4xl md:text-5xl lg:text-[44px] xl:text-[50px] font-bold tracking-[-0.035em] text-[#1C1C1E] leading-[1.12]"
+              aria-label="What if you never missed your next potential customer, client, or deal in WhatsApp trade groups?"
+            >
               What if you never missed your next potential{' '}
               <span className="relative inline-block text-[#1E56A0] min-w-[1ch] text-left">
                 <span>{typedWord || '\u00A0'}</span>
@@ -106,7 +109,8 @@ export function HeroVisual() {
           <div className="lg:col-span-5 flex justify-center items-center pt-2 lg:pt-0">
             <SamsungPhoneFrame
               src="/screens/screen_home.jpg"
-              alt="Mikana Home Feed showing live buyer requests in WhatsApp groups"
+              alt="Mikana Android App live feed capturing buyer requests inside WhatsApp trade groups"
+              priority={true}
             />
           </div>
 

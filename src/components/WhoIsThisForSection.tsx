@@ -23,7 +23,7 @@ export function WhoIsThisForSection() {
   ];
 
   return (
-    <section className="py-12 sm:py-16 bg-[#F8FAFC]">
+    <section id="who-is-this-for" className="py-12 sm:py-16 bg-[#F8FAFC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Large Question Header */}
