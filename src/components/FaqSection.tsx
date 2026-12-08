@@ -47,7 +47,7 @@ export function FaqSection() {
     },
     {
       q: 'How much does Mikana cost and how can I pay?',
-      a: 'Mikana is Free forever for up to 2 groups. Mikana Pro is $9.99/month or $79.99/year (up to 15 groups, 24/7 AutoPilot, Deal Pipeline CRM, and multi-device access), and Agency supports up to 50 groups. Pay locally with EcoCash, OneMoney, or InnBucks, or globally via Visa / Mastercard on Google Play. Use code PIONEER50 for 50% off your first month (first 30 merchants).',
+      a: 'Mikana is Free forever for up to 2 groups. Mikana Pro is $9.99/month or $79.99/year (up to 15 groups, 24/7 AutoPilot, Deal Pipeline CRM, and multi-device access), and Agency supports up to 50 groups. Pay locally with EcoCash, OneMoney, or InnBucks, or globally via Visa / Mastercard on Google Play. Use code PIONEER50 for 50% off your first month.',
     },
     {
       q: 'Is Mikana available now?',

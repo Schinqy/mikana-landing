@@ -1,75 +1,70 @@
-# Mikana — Comprehensive Product & Knowledge Documentation
+# Mikana — Comprehensive Product & Knowledge Documentation (v1.0.1)
 
 ## 1. Product Overview
-Mikana is a dedicated AI sales assistant engineered specifically for commercial trade conducted over WhatsApp. In emerging markets, particularly across Southern Africa (such as Zimbabwe), hundreds of thousands of commercial transactions occur inside large WhatsApp groups where buyers post requests like "Looking for Hilux D4D diesel injector pump", "Who has 50 bags of PPC cement in Msasa?", or "Need 30 tons flatbed truck from Harare to Bulawayo".
+Mikana is an AI sales assistant built specifically for businesses, merchants, contractors, and transporters who win customers inside WhatsApp trade groups. Across Zimbabwe and Southern Africa, thousands of high-intent commercial requests are posted daily inside large WhatsApp groups — requests like "Looking for Hilux D4D diesel injector pump", "Need 200 bags PPC 32.5 cement in Msasa", or "30-tonne flatbed truck needed Harare to Bulawayo".
 
-Because WhatsApp groups move at high speed, trade opportunities are quickly buried under hundreds of messages. Sellers who manually scroll groups miss leads or respond hours late after competitor merchants have already closed the deal.
+Because busy trade groups move fast, inquiries get buried under hundreds of messages within minutes. Sellers who rely on manual scrolling see leads too late after competitors have already quoted and closed the buyer.
 
-Mikana solves this problem:
-1. It continuously monitors selected WhatsApp trade groups 24 hours a day, 7 days a week.
-2. It parses every message in real time, filtering out chatter, noise, jokes, and irrelevant requests.
-3. It cross-references inquiries against the seller's catalog, inventory, and trade profile.
-4. When a matching request is detected, Mikana sends an instant high-priority push notification directly to the seller's Android phone.
-5. If the seller is occupied, an optional AutoPilot engine can craft and dispatch an immediate quote on their behalf.
-
----
-
-## 2. Product Architecture & 5-Step Flow
-
-### Step 01: Connect WhatsApp
-The user pairs their business WhatsApp account using standard multi-device pairing powered by the end-to-end Signal protocol. The user chooses which public trade or community groups to monitor. Mikana never touches, scans, or reads private 1-on-1 chats.
-
-### Step 02: Define What You Sell
-The merchant inputs their product catalog, brand specializations, services, and inventory capabilities (e.g. "Toyota, Nissan, Isuzu engine spares", "Plumbing fittings & PVC pipes", "Agricultural chemicals and seeds"). Mikana’s semantic engine understands natural language variations, slang, typos, and multilingual requests.
-
-### Step 03: 24/7 Group Monitoring
-Mikana's background service tracks conversation streams across all designated trade groups around the clock, even when the merchant's screen is locked or while they are serving in-store customers.
-
-### Step 04: Instant Opportunity Alerts
-When a prospective buyer asks for an item the merchant provides, Mikana generates an actionable lead card within seconds. The card includes:
-- Exact buyer request
-- The WhatsApp group where it was posted
-- Matched inventory item
-- Direct one-tap button to open the chat and reply
-
-### Step 05: AutoPilot Automated Quoting (Optional)
-When activated, AutoPilot allows the merchant to respond instantly with configured price points, stock availability, and shop collection instructions, guaranteeing the merchant is always first to pitch the prospective buyer.
+Mikana solves this end to end:
+1. Continuously monitors selected WhatsApp trade groups 24/7 (2 groups on Free, up to 15 on Pro, up to 50 on Agency).
+2. Evaluates every incoming group inquiry against your product catalog, inventory, and service capabilities.
+3. Delivers instant push notifications to your Android phone within seconds when a matching buyer request appears.
+4. Drafts a grounded quotation referencing your exact stock, pricing, and warranty terms, opening a private 1-on-1 WhatsApp reply quoting the buyer's exact group message so competitors cannot undercut you.
+5. Tracks every lead inside an integrated 11-currency Deal Pipeline CRM (Unquoted → Quoted → Negotiating → Won), with optional human-safe AutoPilot for instant responses when you are busy or away.
 
 ---
 
-## 3. Real-World Use Cases & Supported Verticals
+## 2. Product Architecture & Workflow
 
-1. **Automotive Spare Parts & Accessories**:
-   - Inquiries: "Looking for Toyota Hilux injector pump", "Who has Golf 4 steering rack?", "Need brake pads for Honda Fit 2010".
-   - Benefit: Auto parts groups receive thousands of inquiries daily. Mikana captures parts requests within seconds.
+### Step 01: Connect WhatsApp in Under 60 Seconds (1 Phone Only)
+Pair WhatsApp on the same Android phone using an 8-digit WhatsApp Linked Devices code — no second phone or QR scanner required. Choose only the commercial trade groups you want Mikana to watch. Private 1-on-1 chats, calls, and family conversations are never read or stored.
 
-2. **Building Materials, Hardware & Plumbing**:
-   - Inquiries: "Need 200 bags PPC 32.5 cement delivered to Norton", "Who has 110mm PVC waste pipe?", "3/4 inch galvanised elbows in stock?".
-   - Benefit: High-ticket construction leads are intercepted before contractors buy elsewhere.
+### Step 02: Standby Control Anytime
+Pause or resume group monitoring in 1 tap using Standby Mode without unlinking your WhatsApp session.
 
-3. **Agriculture, Produce & Commodities**:
-   - Inquiries: "Looking for 10 tonnes sugar beans", "Who has day-old Cobb 500 broiler chicks?", "Need ammonium nitrate fertiliser".
-   - Benefit: Commodity trading requires fast price quoting before spot prices change.
+### Step 03: Define Your Catalog & Quoting Guidelines
+Enter your products, part numbers, services, pricing, delivery areas, and warranty rules. Mikana matches buyer slang, typos, part variations, and multilingual trade phrasing against your inventory with 90%–100% match scoring.
 
-4. **Freight, Haulage & Logistics**:
-   - Inquiries: "30 tonne truck needed Harare to Mutare", "Any 7-tonne truck available in Graniteside for loading today?".
-   - Benefit: Instant load-matching for transport operators without waiting on dispatch boards.
+### Step 04: Instant Priority Alerts & Private Reply Quoting
+When a matching buyer request lands, Mikana sends a lock-screen alert to your Android phone. Tap once to review a pre-drafted quote and send it directly to the buyer's private DM quoting their group message.
 
-5. **Trade Services & Technicians**:
-   - Inquiries: "Need certified electrician for borehole solar installation", "Aluminium sliding doors installer needed in Borrowdale".
-
----
-
-## 4. Privacy, Security & Regulatory Compliance
-
-- **No Private Chat Monitoring**: Mikana strictly confines its operations to the specific WhatsApp trade groups designated by the user. Personal messages, family group chats, private 1-on-1 conversations, and phone calls are completely excluded from monitoring.
-- **Signal Protocol Encryption**: Multi-device pairing adheres to end-to-end encryption standards.
-- **Regulatory Framework**: Designed and maintained in compliance with telecommunications standards and regulatory frameworks, including the Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ).
-- **Data Deletion Rights**: Users have the right to revoke group permissions, unlink accounts, and request permanent deletion of all account data via the in-app settings or the web deletion portal at https://mikana.lui.co.zw/delete-account.
+### Step 05: Human-Safe AutoPilot Safeguards
+When enabled, AutoPilot replies automatically while protecting your WhatsApp number:
+- **Human-Paced Delays**: Waits 45–90 seconds before responding so replies feel natural.
+- **Anti-Spam Caps**: Limits follow-ups to 3 replies per buyer and enforces daily sending limits.
+- **Instant Human Takeover**: Stands down immediately the moment you type manually in WhatsApp.
+- **Smart Hand-Off**: Escalates complex negotiation or custom orders back to you.
 
 ---
 
-## 5. Frequently Asked Questions (FAQ)
+## 3. Pricing & Payment Options
+- **Free ($0/forever)**: Up to 2 monitored WhatsApp groups, instant buyer alerts, catalog matching.
+- **Mikana Pro ($9.99/month or $79.99/year — Save 33% at $6.67/mo)**: Up to 15 monitored WhatsApp groups, 24/7 human-safe AutoPilot, Deal Pipeline CRM (11 currencies), and multi-device team access.
+- **Launch Promo Code `PIONEER50`**: Get 50% off your first month of Monthly Pro ($5.00 first month) at https://relay.lui.co.zw/c/PIONEER50.
+- **Agency (Custom)**: Up to 50 monitored WhatsApp groups, multi-rep pipeline workflows, and priority onboarding.
+- **Payment Methods**: EcoCash, OneMoney, InnBucks (local Zimbabwe mobile money & wallet billing), plus Visa / Mastercard via Google Play.
+
+---
+
+## 4. Real-World Use Cases & Vertical Guides
+1. **Automotive Spare Parts & Accessories** — https://mikana.lui.co.zw/use-cases/auto-parts
+   - Sample buyer requests: "Looking for Toyota Hilux D4D injector pump", "Toyota Wish 2009 front wheel bearing?", "Brake pads for Honda Fit GP5 in Kaguvi St".
+2. **Building Materials, Hardware, Plumbing & Solar** — https://mikana.lui.co.zw/use-cases/building-hardware
+   - Sample buyer requests: "Need 200 bags PPC 32.5 cement delivered to Norton", "Who has 110mm PVC waste pipes in Msasa?", "5kVA lithium solar inverter kit quote needed".
+3. **Freight, Haulage & Logistics** — https://mikana.lui.co.zw/use-cases/transport-logistics
+   - Sample buyer requests: "30 tonne flatbed needed Harare to Bulawayo", "Any 7-tonne truck available in Graniteside today?", "Cross-border load Johannesburg to Harare".
+
+---
+
+## 5. Privacy, Security & Regulatory Compliance
+- **No Private Chat Monitoring**: Mikana strictly monitors only the WhatsApp trade groups you explicitly select. Personal messages, family chats, and calls are never accessed, read, or stored.
+- **Encrypted Linked Devices**: Multi-device pairing uses official encrypted WhatsApp Linked Devices sessions.
+- **Regulatory Framework**: Designed and operated in compliance with POTRAZ guidelines in Zimbabwe and Google Play Store policies.
+- **Data Deletion Rights**: Users can unlink WhatsApp anytime or permanently delete their account and associated data in-app or at https://mikana.lui.co.zw/delete-account.
+
+---
+
+## 6. Frequently Asked Questions (FAQ)
 
 ### What is Mikana?
 Mikana helps businesses find customer requests in WhatsApp groups that match what they sell or the services they provide.
@@ -78,40 +73,47 @@ Mikana helps businesses find customer requests in WhatsApp groups that match wha
 No. Customers continue using WhatsApp. Mikana helps the business find relevant opportunities within the conversations where those customers are already asking.
 
 ### Does Mikana monitor every WhatsApp group?
-No. The business chooses the specific groups it wants Mikana to monitor.
+No. The business chooses the groups it wants Mikana to monitor.
 
 ### What about privacy? Does Mikana read my private chats?
-No. Mikana only monitors the specific WhatsApp trade groups you explicitly choose to monitor. Your private 1-on-1 chats, calls, and family conversations are never accessed, read, or stored. Multi-device pairing uses end-to-end Signal protocol encryption.
+No. Mikana only monitors the specific WhatsApp trade groups you explicitly choose to monitor. Your private 1-on-1 chats, calls, and family conversations are never accessed, read, or stored. Multi-device pairing uses encrypted WhatsApp Linked Devices.
 
 ### How does Mikana know what I sell?
-You provide information about your products, services, and capabilities so Mikana knows what kinds of opportunities are relevant to you.
+You provide information about your products, services and capabilities so Mikana knows what kinds of opportunities are relevant to you.
 
 ### What happens when Mikana finds an opportunity?
-Mikana identifies the request, provides the relevant opportunity details, and sends an immediate notification so you can act.
+Mikana identifies the request, provides the relevant opportunity details and sends an immediate notification so you can act.
+
+### Can I link WhatsApp using just one phone?
+Yes. You can link in under 60 seconds using an 8-digit WhatsApp pairing code on the same phone — no second phone or QR scan required.
 
 ### Can Mikana respond for me?
-Yes. AutoPilot can respond when enabled, using the business information and instructions you have provided.
+Yes. AutoPilot can respond when enabled, using the business information and instructions you’ve provided.
+
+### Is AutoPilot safe for my WhatsApp number?
+Yes. AutoPilot uses human-paced 45–90 second delays, caps follow-ups at 3 replies per buyer, enforces daily limits, and immediately stands down if you reply manually from WhatsApp. You can also pause and resume monitoring anytime with 1 tap without unlinking.
 
 ### What if I am offline?
-You can still receive opportunity notifications when connectivity is available, and AutoPilot can continue responding when you have enabled it.
+You can still receive opportunity notifications when connectivity is available, and AutoPilot can continue responding when you’ve enabled it.
 
-### Is Mikana only for large businesses?
-No. Mikana is designed for merchants, freelancers, contractors, service providers, and small businesses.
+### How much does Mikana cost and how can I pay?
+Mikana is Free forever for up to 2 groups. Mikana Pro is $9.99/month or $79.99/year (up to 15 groups, 24/7 AutoPilot, Deal Pipeline CRM, and multi-device access), and Agency supports up to 50 groups. Pay locally with EcoCash, OneMoney, or InnBucks, or globally via Visa / Mastercard on Google Play. Use code PIONEER50 for 50% off your first month.
 
 ### Is Mikana available now?
 Yes! Mikana is officially live and available for download on the Google Play Store for Android. You can install it today and start monitoring your trade groups immediately.
 
 ### Is there an iPhone / iOS version?
-Mikana is currently available on Android. Web and iOS versions are currently in development. If your business operates WhatsApp on Android, you can get started right away.
+iOS early access is coming soon. You can join the iOS waitlist directly on https://mikana.lui.co.zw to be invited first when TestFlight and the App Store release open. If you use WhatsApp on Android, you can get started right away.
 
 ---
 
-## 6. Official Links & Contact Information
+## 7. Official Links & Contact Information
 - **Google Play Store**: https://play.google.com/store/apps/details?id=com.mikana.mikana
-- **Web App / Landing**: https://mikana.lui.co.zw
+- **Promo Claim (`PIONEER50`)**: https://relay.lui.co.zw/c/PIONEER50
+- **Website**: https://mikana.lui.co.zw
 - **Privacy Policy**: https://mikana.lui.co.zw/privacy
 - **Terms of Service**: https://mikana.lui.co.zw/terms
 - **Account Deletion Portal**: https://mikana.lui.co.zw/delete-account
 - **Developer / Company**: Lui Tech
-- **Customer Support**: info@lui.co.zw
+- **Customer Support**: info@lui.co.zw / luitechzw@gmail.com
 - **Direct Phone & WhatsApp**: +263 776 432 893 / +263 780 331 740

@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { ArrowRight, CheckCircle2, Zap, ShieldCheck } from 'lucide-react';
 import { SamsungPhoneFrame } from './SamsungPhoneFrame';
 
@@ -98,9 +99,12 @@ export function ProductFlowSection() {
 
           <div className="lg:col-span-6 lg:order-1 flex justify-center">
             <div className="max-w-md w-full rounded-3xl overflow-hidden shadow-2xl border border-[#2D3139] bg-[#16181D]">
-              <img
+              <Image
                 src="/screens/screenshot_notification.jpg"
                 alt="Mikana Lock Screen Notification"
+                width={4320}
+                height={1684}
+                sizes="(max-width: 768px) 95vw, 448px"
                 className="w-full h-auto object-cover select-none"
               />
             </div>

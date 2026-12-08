@@ -45,10 +45,6 @@ export function PromoStrip() {
           )}
         </button>
 
-        <span className="text-[11px] text-slate-300 hidden sm:inline">
-          (First 30 merchants)
-        </span>
-
         <a
           href={CLAIM_URL}
           target="_blank"

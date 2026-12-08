@@ -24,21 +24,21 @@ export function Navbar() {
 
           {/* Clean Center Navigation Links */}
           <nav className="hidden md:flex items-center gap-8 text-[13.5px] font-medium text-[#55534E]">
-            <a href="#how-it-works" className="hover:text-[#1C1C1E] transition-colors">
+            <Link href="/#how-it-works" className="hover:text-[#1C1C1E] transition-colors">
               How It Works
-            </a>
-            <a href="#examples" className="hover:text-[#1C1C1E] transition-colors">
+            </Link>
+            <Link href="/#examples" className="hover:text-[#1C1C1E] transition-colors">
               Examples
-            </a>
-            <a href="#demo" className="hover:text-[#1C1C1E] transition-colors">
+            </Link>
+            <Link href="/#demo" className="hover:text-[#1C1C1E] transition-colors">
               Live Flow
-            </a>
-            <a href="#pricing" className="hover:text-[#1C1C1E] transition-colors">
+            </Link>
+            <Link href="/#pricing" className="hover:text-[#1C1C1E] transition-colors">
               Pricing
-            </a>
-            <a href="#faq" className="hover:text-[#1C1C1E] transition-colors">
+            </Link>
+            <Link href="/#faq" className="hover:text-[#1C1C1E] transition-colors">
               FAQ
-            </a>
+            </Link>
           </nav>
 
           {/* Action Button - Direct Google Play link */}
@@ -61,48 +61,48 @@ export function Navbar() {
         {/* Mobile Menu Dropdown inside glossy container */}
         {mobileMenuOpen && (
           <div className="md:hidden border-t border-black/[0.06] px-5 pt-3 pb-5 space-y-3 text-sm font-medium">
-            <a
-              href="#overview"
+            <Link
+              href="/#overview"
               onClick={() => setMobileMenuOpen(false)}
               className="block text-[#1C1C1E] hover:text-[#1E56A0] py-1 transition-colors"
             >
               Overview
-            </a>
-            <a
-              href="#how-it-works"
+            </Link>
+            <Link
+              href="/#how-it-works"
               onClick={() => setMobileMenuOpen(false)}
               className="block text-[#1C1C1E] hover:text-[#1E56A0] py-1 transition-colors"
             >
               How It Works
-            </a>
-            <a
-              href="#examples"
+            </Link>
+            <Link
+              href="/#examples"
               onClick={() => setMobileMenuOpen(false)}
               className="block text-[#1C1C1E] hover:text-[#1E56A0] py-1 transition-colors"
             >
               Examples
-            </a>
-            <a
-              href="#demo"
+            </Link>
+            <Link
+              href="/#demo"
               onClick={() => setMobileMenuOpen(false)}
               className="block text-[#1C1C1E] hover:text-[#1E56A0] py-1 transition-colors"
             >
               Live Flow
-            </a>
-            <a
-              href="#pricing"
+            </Link>
+            <Link
+              href="/#pricing"
               onClick={() => setMobileMenuOpen(false)}
               className="block text-[#1C1C1E] hover:text-[#1E56A0] py-1 transition-colors"
             >
               Pricing
-            </a>
-            <a
-              href="#faq"
+            </Link>
+            <Link
+              href="/#faq"
               onClick={() => setMobileMenuOpen(false)}
               className="block text-[#1C1C1E] hover:text-[#1E56A0] py-1 transition-colors"
             >
               FAQ
-            </a>
+            </Link>
             <div className="pt-2">
               <a
                 href={PLAY_STORE_URL}

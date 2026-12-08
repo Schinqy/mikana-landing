@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { ArrowRight, Check } from 'lucide-react';
 import { SamsungPhoneFrame } from './SamsungPhoneFrame';
 
@@ -32,9 +33,12 @@ export function NotificationSection() {
             </div>
             
             <div className="rounded-3xl overflow-hidden shadow-xl border border-[#2D3139] bg-[#16181D]">
-              <img
+              <Image
                 src="/screens/screenshot_notification.jpg"
                 alt="Mikana Lock-Screen Notification: New Inquiry Automotive for Nissan Sunny"
+                width={4320}
+                height={1684}
+                sizes="(max-width: 1024px) 95vw, 480px"
                 className="w-full h-auto object-cover select-none"
               />
             </div>

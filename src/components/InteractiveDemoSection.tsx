@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { SamsungPhoneFrame } from './SamsungPhoneFrame';
 
@@ -46,9 +47,12 @@ export function InteractiveDemoSection() {
           {/* Real WhatsApp chat inquiry screenshot crop rendered at true aspect ratio */}
           <div className="my-auto py-2">
             <div className="rounded-xl overflow-hidden shadow-2xl border border-white/10 bg-[#1F2C34]">
-              <img
+              <Image
                 src="/screens/screen_missed_opp.jpg"
                 alt="WhatsApp trade group inquiry"
+                width={1080}
+                height={523}
+                sizes="280px"
                 className="w-full h-auto object-contain select-none"
               />
             </div>
@@ -72,10 +76,12 @@ export function InteractiveDemoSection() {
       caption: 'Inquiry qualified and matched against merchant catalog',
       renderScreen: () => (
         <div className="relative w-full h-full bg-white">
-          <img
+          <Image
             src="/screens/screen_lead.png"
             alt="Mikana Home feed showing matched trade opportunities"
-            className="w-full h-full object-cover object-top select-none"
+            fill
+            sizes="295px"
+            className="object-cover object-top select-none"
           />
         </div>
       ),
@@ -92,17 +98,22 @@ export function InteractiveDemoSection() {
       renderScreen: () => (
         <div className="relative w-full h-full bg-[#0D1117] overflow-hidden select-none">
           {/* Real Android phone lock screen background */}
-          <img
+          <Image
             src="/screens/screen_live.png"
             alt="Android Lock Screen"
-            className="w-full h-full object-cover select-none opacity-85"
+            fill
+            sizes="295px"
+            className="object-cover select-none opacity-85"
           />
           {/* Real push notification banner sitting naturally at true proportions */}
           <div className="absolute top-12 sm:top-14 inset-x-2.5 z-20">
             <div className="rounded-2xl overflow-hidden shadow-[0_12px_36px_rgba(0,0,0,0.6)] border border-white/15 bg-[#16181D]">
-              <img
+              <Image
                 src="/screens/screenshot_notification.jpg"
                 alt="Mikana Lock-Screen Notification"
+                width={4320}
+                height={1684}
+                sizes="280px"
                 className="w-full h-auto object-contain select-none"
               />
             </div>
@@ -126,10 +137,12 @@ export function InteractiveDemoSection() {
       caption: 'Pre-filled WhatsApp quote ready for instant private dispatch',
       renderScreen: () => (
         <div className="relative w-full h-full bg-white">
-          <img
+          <Image
             src="/screens/screen_quote.jpg"
             alt="Mikana Quick Quote composer screen"
-            className="w-full h-full object-cover object-top select-none"
+            fill
+            sizes="295px"
+            className="object-cover object-top select-none"
           />
         </div>
       ),
@@ -145,10 +158,12 @@ export function InteractiveDemoSection() {
       caption: 'Deal logged and tracked through Quoted, Negotiating, and Won stages',
       renderScreen: () => (
         <div className="relative w-full h-full bg-white">
-          <img
+          <Image
             src="/screens/screen_pipeline_clean.png"
             alt="Mikana deal pipeline tracking sales stages"
-            className="w-full h-full object-cover object-top select-none"
+            fill
+            sizes="295px"
+            className="object-cover object-top select-none"
           />
         </div>
       ),

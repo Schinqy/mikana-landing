@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 
 interface SamsungPhoneFrameProps {
   src?: string;
@@ -34,14 +35,13 @@ export function SamsungPhoneFrame({
             children
           ) : src ? (
             <div className="relative w-full h-full overflow-hidden bg-[#FFFFFF]">
-              <img
+              <Image
                 src={src}
                 alt={alt || ''}
-                className="w-full h-full object-cover object-top select-none"
-                loading={priority ? 'eager' : 'lazy'}
-                decoding="async"
-                // @ts-expect-error fetchPriority supported in modern browsers
-                fetchpriority={priority ? 'high' : 'auto'}
+                fill
+                sizes="(max-width: 640px) 280px, 295px"
+                priority={priority}
+                className="object-cover object-top select-none"
               />
             </div>
           ) : null}

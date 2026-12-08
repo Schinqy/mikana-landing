@@ -19,12 +19,12 @@ export function FinalScreen() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
           <GooglePlayButton variant="pill" />
-          <a
-            href="#demo"
+          <Link
+            href="/#demo"
             className="w-full sm:w-auto px-6 py-2.5 rounded-full font-medium text-sm text-[#1C1C1E] bg-white hover:bg-[#F4F4F0] border border-[#E5E5E0] transition-colors shadow-2xs"
           >
             See Live Demo
-          </a>
+          </Link>
         </div>
       </div>
 
@@ -81,12 +81,15 @@ export function FinalScreen() {
           {/* Bottom row: Links & Copyright */}
           <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#71717A]">
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-              <a href="#how-it-works" className="hover:text-[#1C1C1E] transition-colors">How It Works</a>
-              <a href="#demo" className="hover:text-[#1C1C1E] transition-colors">Live Flow</a>
-              <a href="#examples" className="hover:text-[#1C1C1E] transition-colors">Examples</a>
-              <a href="#pricing" className="hover:text-[#1C1C1E] transition-colors">Pricing</a>
+              <Link href="/#how-it-works" className="hover:text-[#1C1C1E] transition-colors">How It Works</Link>
+              <Link href="/#demo" className="hover:text-[#1C1C1E] transition-colors">Live Flow</Link>
+              <Link href="/#examples" className="hover:text-[#1C1C1E] transition-colors">Examples</Link>
+              <Link href="/#pricing" className="hover:text-[#1C1C1E] transition-colors">Pricing</Link>
+              <Link href="/use-cases/auto-parts" className="hover:text-[#1C1C1E] transition-colors">Auto Parts</Link>
+              <Link href="/use-cases/building-hardware" className="hover:text-[#1C1C1E] transition-colors">Building &amp; Solar</Link>
+              <Link href="/use-cases/transport-logistics" className="hover:text-[#1C1C1E] transition-colors">Transport &amp; Freight</Link>
               <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="hover:text-[#1C1C1E] transition-colors font-medium">Google Play Store</a>
-              <a href="#faq" className="hover:text-[#1C1C1E] transition-colors">FAQ</a>
+              <Link href="/#faq" className="hover:text-[#1C1C1E] transition-colors">FAQ</Link>
               <Link href="/privacy" className="hover:text-[#1C1C1E] transition-colors font-medium">Privacy Policy</Link>
               <Link href="/terms" className="hover:text-[#1C1C1E] transition-colors font-medium">Terms of Service</Link>
               <Link href="/delete-account" className="hover:text-[#DC2626] transition-colors font-medium">Delete Account</Link>

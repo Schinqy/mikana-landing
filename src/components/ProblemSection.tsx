@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { XCircle, CheckCircle2, Clock, Zap, ArrowRight } from 'lucide-react';
 
 export function ProblemSection() {
@@ -49,10 +50,12 @@ export function ProblemSection() {
                   
                   {/* Screen Display showing WhatsApp dark background */}
                   <div className="relative w-full h-full rounded-[30px] sm:rounded-[34px] overflow-hidden bg-[#0B141A]">
-                    <img
+                    <Image
                       src="/screens/screen_missed_opp.jpg"
                       alt="Missed WhatsApp trade opportunity"
-                      className="w-full h-full object-cover object-center select-none"
+                      fill
+                      sizes="225px"
+                      className="object-cover object-center select-none"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none" />
                   </div>
@@ -84,9 +87,12 @@ export function ProblemSection() {
 
                     {/* Chat screenshot crop */}
                     <div className="rounded-xl overflow-hidden border border-[#E5E5E0] bg-[#16181D]">
-                      <img
+                      <Image
                         src="/screens/screen_missed_opp.jpg"
                         alt="Customer already bought from someone else"
+                        width={1080}
+                        height={523}
+                        sizes="(max-width: 768px) 90vw, 440px"
                         className="w-full h-auto object-cover select-none"
                       />
                     </div>
@@ -136,10 +142,12 @@ export function ProblemSection() {
                   
                   {/* Screen Display showing Real App Interface */}
                   <div className="relative w-full h-full rounded-[30px] sm:rounded-[34px] overflow-hidden bg-white">
-                    <img
+                    <Image
                       src="/screens/screen_home.jpg"
                       alt="Mikana live inquiry feed"
-                      className="w-full h-full object-cover object-top select-none"
+                      fill
+                      sizes="225px"
+                      className="object-cover object-top select-none"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none" />
                   </div>

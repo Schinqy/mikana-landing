@@ -148,7 +148,7 @@ export function PricingSection() {
                       <Tag className="w-3.5 h-3.5 text-[#1E56A0] shrink-0" />
                       <span>
                         First month <strong className="text-[#1E56A0]">$5.00</strong> with{' '}
-                        <span className="font-mono font-bold">{PIONEER_CODE}</span> (30 spots)
+                        <span className="font-mono font-bold">{PIONEER_CODE}</span>
                       </span>
                     </div>
                     <button
