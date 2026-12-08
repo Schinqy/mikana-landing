@@ -33,6 +33,9 @@ export function Navbar() {
             <a href="#demo" className="hover:text-[#1C1C1E] transition-colors">
               Live Flow
             </a>
+            <a href="#pricing" className="hover:text-[#1C1C1E] transition-colors">
+              Pricing
+            </a>
             <a href="#faq" className="hover:text-[#1C1C1E] transition-colors">
               FAQ
             </a>
@@ -85,6 +88,13 @@ export function Navbar() {
               className="block text-[#1C1C1E] hover:text-[#1E56A0] py-1 transition-colors"
             >
               Live Flow
+            </a>
+            <a
+              href="#pricing"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block text-[#1C1C1E] hover:text-[#1E56A0] py-1 transition-colors"
+            >
+              Pricing
             </a>
             <a
               href="#faq"

@@ -84,6 +84,7 @@ export function FinalScreen() {
               <a href="#how-it-works" className="hover:text-[#1C1C1E] transition-colors">How It Works</a>
               <a href="#demo" className="hover:text-[#1C1C1E] transition-colors">Live Flow</a>
               <a href="#examples" className="hover:text-[#1C1C1E] transition-colors">Examples</a>
+              <a href="#pricing" className="hover:text-[#1C1C1E] transition-colors">Pricing</a>
               <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="hover:text-[#1C1C1E] transition-colors font-medium">Google Play Store</a>
               <a href="#faq" className="hover:text-[#1C1C1E] transition-colors">FAQ</a>
               <Link href="/privacy" className="hover:text-[#1C1C1E] transition-colors font-medium">Privacy Policy</Link>

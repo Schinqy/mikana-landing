@@ -10,6 +10,7 @@ import { AutoPilotSection } from '@/components/AutoPilotSection';
 import { RealExamplesSection } from '@/components/RealExamplesSection';
 import { WhoIsThisForSection } from '@/components/WhoIsThisForSection';
 import { BiggerIdeaSection } from '@/components/BiggerIdeaSection';
+import { PricingSection } from '@/components/PricingSection';
 import { TryItSection } from '@/components/TryItSection';
 import { FaqSection } from '@/components/FaqSection';
 import { FinalScreen } from '@/components/FinalScreen';
@@ -52,7 +53,10 @@ export default function Home() {
         {/* Section 10: The Bigger Idea (100 conversations -> Relevant -> Your opportunities) */}
         <BiggerIdeaSection />
 
-        {/* Section 11: Try It (Try Mikana + Short 3-field Join Test form) */}
+        {/* Section 11: Pricing & Local Payment Rails */}
+        <PricingSection />
+
+        {/* Section 12: Try It (Try Mikana + Short 3-field Join Test form) */}
         <TryItSection />
 
         {/* Section 12: FAQ (10 questions in clean accordion) */}
