@@ -19,7 +19,7 @@ export function FaqSection() {
     },
     {
       q: 'What about privacy? Does Mikana read my private chats?',
-      a: 'No. Mikana only monitors the specific WhatsApp trade groups you explicitly choose to monitor. Your private 1-on-1 chats, calls, and family conversations are never accessed, read, or stored. Multi-device pairing uses end-to-end Signal protocol encryption.',
+      a: 'No. Mikana only monitors the specific WhatsApp trade groups you explicitly choose to monitor. Your private 1-on-1 chats, calls, and family conversations are never accessed, read, or stored. Multi-device pairing uses encrypted WhatsApp Linked Devices.',
     },
     {
       q: 'How does Mikana know what I sell?',
@@ -30,16 +30,24 @@ export function FaqSection() {
       a: 'Mikana identifies the request, provides the relevant opportunity details and sends an immediate notification so you can act.',
     },
     {
+      q: 'Can I link WhatsApp using just one phone?',
+      a: 'Yes. You can link in under 60 seconds using an 8-digit WhatsApp pairing code on the same phone — no second phone or QR scan required.',
+    },
+    {
       q: 'Can Mikana respond for me?',
       a: 'Yes. AutoPilot can respond when enabled, using the business information and instructions you’ve provided.',
+    },
+    {
+      q: 'Is AutoPilot safe for my WhatsApp number?',
+      a: 'Yes. AutoPilot uses human-paced 45–90 second delays, caps follow-ups at 3 replies per buyer, enforces daily limits, and immediately stands down if you reply manually from WhatsApp. You can also pause and resume monitoring anytime with 1 tap without unlinking.',
     },
     {
       q: 'What if I am offline?',
       a: 'You can still receive opportunity notifications when connectivity is available, and AutoPilot can continue responding when you’ve enabled it.',
     },
     {
-      q: 'Is Mikana only for large businesses?',
-      a: 'No. Mikana is designed for merchants, freelancers, contractors, service providers and small businesses.',
+      q: 'How much does Mikana cost and how can I pay?',
+      a: 'Mikana is Free forever for up to 2 groups. Mikana Pro is $9.99/month or $79.99/year (up to 15 groups, 24/7 AutoPilot, Deal Pipeline CRM, and multi-device access), and Agency supports up to 50 groups. Pay locally with EcoCash, OneMoney, or InnBucks, or globally via Visa / Mastercard on Google Play. Use code PIONEER50 for 50% off your first month (first 30 merchants).',
     },
     {
       q: 'Is Mikana available now?',
@@ -47,7 +55,7 @@ export function FaqSection() {
     },
     {
       q: 'Is there an iPhone / iOS version?',
-      a: 'Mikana is currently available on Android. Web and iOS versions are currently in development. If your business operates WhatsApp on Android, you can get started right away.',
+      a: 'iOS early access is coming soon. You can join the iOS waitlist directly on this page to be invited first when TestFlight and the App Store release open. If you use WhatsApp on Android, you can get started right away.',
     },
   ];
 

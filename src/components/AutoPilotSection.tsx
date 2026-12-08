@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { ArrowRight, Bot, Clock, CheckCircle2, ShieldCheck, Zap } from 'lucide-react';
+import { ArrowRight, Clock, ShieldCheck, UserCheck } from 'lucide-react';
 
 export function AutoPilotSection() {
   return (
@@ -63,30 +63,51 @@ export function AutoPilotSection() {
               <p className="text-xs text-blue-100 font-medium leading-relaxed">
                 “Yes, we can help with the 30 bags. Let me confirm the delivery details and final price for you.”
               </p>
-              <div className="text-[10px] text-blue-300">Responded in 12 seconds</div>
+              <div className="text-[10px] text-blue-300">Human-paced reply (45–90s)</div>
             </div>
 
           </div>
 
-          {/* Underneath Clarification */}
-          <div className="mt-8 pt-8 border-t border-[#E2E8F0] text-center space-y-4 max-w-2xl mx-auto">
-            <p className="text-sm sm:text-base text-[#486581] leading-relaxed">
-              AutoPilot can keep the conversation moving when you're busy or offline, 
-              using the business information and instructions you've provided.
-            </p>
+          {/* 3-Column AutoPilot Safeguards */}
+          <div className="mt-8 pt-8 border-t border-[#E2E8F0] space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 text-left">
+              <div className="p-4 rounded-2xl bg-[#FAFAF8] border border-[#E5E5E0] space-y-1.5">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#0B2545]">
+                  <UserCheck className="w-4 h-4 text-[#1E56A0] shrink-0" />
+                  <span>Instant Human Takeover</span>
+                </div>
+                <p className="text-xs text-[#66645D] leading-relaxed">
+                  The moment you reply from your WhatsApp phone, AutoPilot stands down automatically.
+                </p>
+              </div>
 
-            <div className="p-4 rounded-xl bg-white border border-[#CBD5E1] inline-block">
-              <div className="text-sm font-black text-[#0B2545]">
-                YOU SET IT UP. MIKANA TAKES IT FROM THERE.
+              <div className="p-4 rounded-2xl bg-[#FAFAF8] border border-[#E5E5E0] space-y-1.5">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#0B2545]">
+                  <Clock className="w-4 h-4 text-[#1E56A0] shrink-0" />
+                  <span>Human-Paced &amp; Capped</span>
+                </div>
+                <p className="text-xs text-[#66645D] leading-relaxed">
+                  Natural 45–90s typing delay, capped at 3 follow-ups and strict daily anti-ban limits.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-[#FAFAF8] border border-[#E5E5E0] space-y-1.5">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#0B2545]">
+                  <ShieldCheck className="w-4 h-4 text-[#1E56A0] shrink-0" />
+                  <span>Smart Hand-Off</span>
+                </div>
+                <p className="text-xs text-[#66645D] leading-relaxed">
+                  Yields straight to you whenever a buyer bargains below your floor or sends photos or voice notes.
+                </p>
               </div>
             </div>
 
-            <div>
+            <div className="text-center">
               <a
-                href="#try-it"
+                href="#pricing"
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1E56A0] hover:text-[#0B2545] underline underline-offset-4"
               >
-                <span>See AutoPilot in Action</span>
+                <span>Explore Pro &amp; AutoPilot</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </a>
             </div>

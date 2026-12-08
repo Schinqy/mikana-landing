@@ -1,11 +1,13 @@
 'use client';
 
 import React, { useState } from 'react';
-import { CheckCircle2, ShieldCheck, Sparkles, Smartphone, ArrowRight, ChevronDown, ChevronUp } from 'lucide-react';
+import { CheckCircle2, ShieldCheck, ArrowRight, ChevronDown, ChevronUp } from 'lucide-react';
 import { GooglePlayButton } from './GooglePlayButton';
 import { PlayStoreQrCard } from './PlayStoreQrCard';
+import { IosWaitlistModal } from './IosWaitlistModal';
 
 export function TryItSection() {
+  const [iosModalOpen, setIosModalOpen] = useState(false);
   const [showConcierge, setShowConcierge] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
@@ -68,8 +70,21 @@ export function TryItSection() {
               </div>
 
               {/* Big CTA */}
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
-                <GooglePlayButton variant="hero" className="justify-center" />
+              <div className="space-y-2.5 pt-1">
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                  <GooglePlayButton variant="hero" className="justify-center" />
+                </div>
+                <div id="ios-waitlist" className="text-[12.5px] text-[#71717A]">
+                  On iPhone?{' '}
+                  <button
+                    type="button"
+                    onClick={() => setIosModalOpen(true)}
+                    className="inline-flex items-center gap-1 font-semibold text-[#1C1C1E] hover:text-[#1E56A0] transition-colors cursor-pointer"
+                  >
+                    <span>Join the iOS waitlist</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
               </div>
 
               {/* 3 Steps */}
@@ -88,7 +103,7 @@ export function TryItSection() {
                     <span className="flex items-center justify-center w-5 h-5 rounded-full bg-[#1E56A0]/10 text-[#1E56A0] font-bold shrink-0">
                       2
                     </span>
-                    <span>Link your WhatsApp account via secure multi-device pairing.</span>
+                    <span>Link your WhatsApp in 60 seconds with an 8-digit pairing code (no second phone needed) or QR scan.</span>
                   </div>
                   <div className="flex items-start gap-2.5">
                     <span className="flex items-center justify-center w-5 h-5 rounded-full bg-[#1E56A0]/10 text-[#1E56A0] font-bold shrink-0">
@@ -107,7 +122,11 @@ export function TryItSection() {
                 </div>
                 <div className="flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-[#1E56A0]" />
-                  <span>Signal-Protocol Encrypted</span>
+                  <span>Encrypted Linked Devices</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-[#16A34A]" />
+                  <span>1-Tap Pause &amp; Resume</span>
                 </div>
               </div>
             </div>
@@ -211,6 +230,8 @@ export function TryItSection() {
         </div>
 
       </div>
+
+      <IosWaitlistModal isOpen={iosModalOpen} onClose={() => setIosModalOpen(false)} />
     </section>
   );
 }

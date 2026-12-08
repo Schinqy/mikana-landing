@@ -30,7 +30,7 @@ export function ProductFlowSection() {
                 Step 1
               </span>
               <span className="text-xs font-semibold text-[#66645D]">
-                24/7 Group Radar
+                24/7 Group Monitoring
               </span>
             </div>
             <h3 className="text-2xl sm:text-4xl font-bold text-[#1C1C1E] tracking-tight leading-snug">
@@ -42,7 +42,7 @@ export function ProductFlowSection() {
             <ul className="space-y-2.5 pt-2 text-sm text-[#1C1C1E]">
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#16A34A] shrink-0" />
-                <span>Monitors 5 to 50+ groups simultaneously</span>
+                <span>Start free with 2 groups; scale to 15 (Pro) or 50 (Agency)</span>
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#16A34A] shrink-0" />
@@ -50,7 +50,7 @@ export function ProductFlowSection() {
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#16A34A] shrink-0" />
-                <span>Flags urgent, unquoted trade requests first</span>
+                <span>1-tap Standby Pause &amp; Resume without unlinking</span>
               </li>
             </ul>
           </div>
@@ -131,11 +131,11 @@ export function ProductFlowSection() {
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#16A34A] shrink-0" />
-                <span>Opens direct private chat so other group sellers don’t undercut</span>
+                <span>Quotes the buyer’s exact group message privately so competitors can’t undercut</span>
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#16A34A] shrink-0" />
-                <span>AutoPilot can send the quote automatically within 2 minutes</span>
+                <span>Track every lead from Unquoted to Won in your Deal Pipeline CRM (11 currencies supported)</span>
               </li>
             </ul>
           </div>
