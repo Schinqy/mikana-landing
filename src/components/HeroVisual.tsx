@@ -4,14 +4,16 @@ import React, { useState, useEffect } from 'react';
 import { ArrowRight, ShieldCheck, Zap } from 'lucide-react';
 import { SamsungPhoneFrame } from './SamsungPhoneFrame';
 import { GooglePlayButton } from './GooglePlayButton';
+import { IosWaitlistModal } from './IosWaitlistModal';
 
 const SWAP_WORDS = ['customer', 'client', 'deal', 'buyer', 'sale'];
 
 export function HeroVisual() {
   const [wordIndex, setWordIndex] = useState(0);
-  const [subIndex, setSubIndex] = useState(0);
+  const [subIndex, setSubIndex] = useState(SWAP_WORDS[0].length);
   const [isDeleting, setIsDeleting] = useState(false);
   const [reduced, setReduced] = useState(false);
+  const [iosModalOpen, setIosModalOpen] = useState(false);
 
   useEffect(() => {
     setReduced(window.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -87,6 +89,19 @@ export function HeroVisual() {
               </a>
             </div>
 
+            {/* Platform Availability & iOS Waitlist Link */}
+            <div className="text-[13px] text-[#71717A]">
+              On iPhone?{' '}
+              <button
+                type="button"
+                onClick={() => setIosModalOpen(true)}
+                className="inline-flex items-center gap-1 font-semibold text-[#1C1C1E] hover:text-[#1E56A0] transition-colors cursor-pointer"
+              >
+                <span>Join the iOS waitlist</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </button>
+            </div>
+
             {/* Quick Proof Badges */}
             <div className="pt-2 sm:pt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#71717A]">
               <div className="flex items-center gap-2">
@@ -116,6 +131,8 @@ export function HeroVisual() {
 
         </div>
       </div>
+
+      <IosWaitlistModal isOpen={iosModalOpen} onClose={() => setIosModalOpen(false)} />
     </section>
   );
 }

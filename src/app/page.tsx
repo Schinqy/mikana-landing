@@ -1,5 +1,6 @@
 import React from 'react';
 import { Navbar } from '@/components/Navbar';
+import { PromoStrip } from '@/components/PromoStrip';
 import { HeroVisual } from '@/components/HeroVisual';
 import { ProblemSection } from '@/components/ProblemSection';
 import { ProductFlowSection } from '@/components/ProductFlowSection';
@@ -17,6 +18,9 @@ import { MobileStickyBar } from '@/components/MobileStickyBar';
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#FAFAF8] text-[#1C1C1E] flex flex-col font-sans selection:bg-[#1C1C1E] selection:text-white pb-16 sm:pb-0">
+      {/* Pioneer Promo Strip */}
+      <PromoStrip />
+
       {/* Sticky Clean Header */}
       <Navbar />
 
